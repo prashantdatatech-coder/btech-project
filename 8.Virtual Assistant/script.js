@@ -119,3 +119,4 @@ function takeCommand(message){
         speak(finalText)
         window.open(`https://www.google.com/search?q=${message.replace("veerana","")}`,"_blank")
     }
+}
